@@ -1,0 +1,36 @@
+# Environment
+.env
+.env.*
+*.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Qdrant local storage
+qdrant_storage/
+
+# Git
+.git/
+.gitignore
+
+# Virtual environment
+venv/
+.venv/
+
+# Test & dev files
+test_*.py
+compare_search.py
+findings_report.md
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
